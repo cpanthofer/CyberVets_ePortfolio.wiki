@@ -1,0 +1,2 @@
+I am a master Explosive Ordnance Disposal NCO. I have maintained positions of increased scope and responsibility for 20 years in the United States Department of Defense. I have 15 years of managing small and medium teams in extreme operational environments. My experience ranges from operating as a team leader in Afghanistan to capability development for material solutions and supporting U.S. European Command as an EOD subject matter expert and operations officer. 
+
